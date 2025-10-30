@@ -1,0 +1,7 @@
+To: info@ked-technology.com
+Subject: Website Query
+                                 
+Name:      [name]
+E-mail:    [email]
+Company:   [company]
+Message:   [message]
